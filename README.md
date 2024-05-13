@@ -1,3 +1,3 @@
-# <<Ejercicio ordenamiento por Esteban Blanco Madrid.>>
-Este es el código de ordenamiento por cubetas de números aleatorios.
+# <<Ejercicios de Programación Esteban Blanco Madrid.>>
+Estos son los ejercicios de matrices
 Espero le guste :D
