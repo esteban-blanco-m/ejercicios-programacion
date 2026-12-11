@@ -1,0 +1,11 @@
+*.exe
+*.o
+*.out
+a.out
+.vscode/
+.idea/
+.DS_Store
+.claude/
+.cursor/
+CLAUDE.md
+AGENTS.md
