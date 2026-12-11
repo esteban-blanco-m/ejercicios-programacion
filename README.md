@@ -1,10 +1,10 @@
-# Ejercicios de Programación
+# Introducción a la Programación
 
-Ejercicios en C++ del curso de introducción a la programación: arreglos, matrices, ordenamiento y simulación. Cada archivo es un programa independiente.
+Ejercicios y proyecto final en C++ del curso de Introducción a la Programación (Pontificia Universidad Javeriana, 2024): arreglos, matrices, ordenamiento, simulación y manejo de archivos. Cada programa es independiente.
 
 ```mermaid
 mindmap
-  root((Ejercicios C++))
+  root((Intro a la Programación))
     Matrices
       Punto silla
       Sumideros de la piscina
@@ -20,6 +20,8 @@ mindmap
       Arreglos emparedados
       Colados en la fila
       Números afortunados
+    Proyecto final
+      Sistema meteorológico
 ```
 
 ## Contenido
@@ -35,6 +37,7 @@ mindmap
 | `ordenamiento-cubetas/` | `ordenamiento_cubetas.cpp` | Ordenamiento por cubetas (*bucket sort*) de números aleatorios; `explicacion.pdf` lo desarrolla en papel |
 | `parciales/parcial-1/` | `cubifinitos.cpp`, `emparedados.cpp` | Ejercicios de arreglos del primer parcial |
 | `parciales/parcial-2/` | `colados.cpp`, `numeros_afortunados.cpp` | Ejercicios de arreglos y ordenamiento del segundo parcial |
+| `proyecto-final/` | `sistema_meteorologico.cpp` | Proyecto final: sistema de previsiones meteorológicas con usuarios, consultas por fecha, promedios, probabilidades y tabla de frecuencias |
 
 ## Compilar y ejecutar
 
